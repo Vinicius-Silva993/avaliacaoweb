@@ -1,0 +1,132 @@
+body{
+    width: 480px;
+    margin: 0 auto;
+    background-color: #3c3c3c;
+}
+
+.playwrite-gb-j-uniquifier {
+  font-family: "Playwrite GB J", cursive;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+.perfil{
+    background-color: #03001a;
+    color: #ffffff;
+    font-family: 'Times New Roman';
+    text-align: center;
+    padding-bottom: 10px;
+}
+
+.perfil img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    border: solid 2.5px rgb(221, 167, 29);
+    margin-top: 40px;
+}
+
+
+.perfil h2 {
+    color: goldenrod;
+    margin-bottom: 0;
+    font-family: 'Playwrite GB J';
+}
+
+.barra {
+    background-color: rgb(221, 167, 29);
+    height: 1px;
+    width: 100px;
+    margin: 0 20px;
+}
+
+.estrela{
+    background-color: #dda71d;
+    width: 3px;
+    height: 3px;
+    padding: 3px;
+    margin-top: -4px;
+    transform: rotate(43deg);
+}
+.efeito {
+    display: inline-flex;
+}
+
+.skills {
+    color: #160134;
+    background-color: #ffffff;
+    margin-top: -15px;
+    padding-top: 3px;
+    padding-bottom: 10px;
+}
+
+.skills h1 {
+    text-align: center;
+    font-family:'Lucida Sans';
+    font-size: 21pt;
+    text-shadow: 2px 2px 3px gray;
+}
+
+.habilidade {
+    border: 2px solid #160134;
+    border-radius: 15px 50px 0 15px;
+    margin: 10px;
+    padding: 10px;
+    font-family: arial;
+    font-size: 14px;
+    display: flex;
+    margin-inline-end: 35px;
+}
+
+.habilidade img{
+    width: 40px;
+    height: 40px;
+    margin-top: 2px;
+    margin-right: 10px;
+}
+
+.rodape{
+    background-color: #03001a;
+    color: aliceblue;
+    margin-top: -8px;
+    padding-top: 5px;
+    text-align: center;
+    font-family: 'Segoe UI';
+    font-weight: lighter;
+    padding-bottom: 25px;
+}
+
+.rodape p{
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 32px;
+}
+
+.rodape img{
+    width: 25px;
+    height: 25px;
+}
+
+
+.rsocial {
+    margin-top: 15px;
+    margin-right: 16px;
+    margin-inline: 140px;
+    display: flex;
+}
+
+.rsocial img{
+    width: 40px;
+    height: 40px;
+    margin-top: 1px;
+    margin-right: 10px;
+    align-items: center;
+}
+
+.rsocial a{
+    display: flex;
+    text-decoration: none;
+    color: aliceblue;
+    margin-top: 16px;
+}
